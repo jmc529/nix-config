@@ -8,7 +8,7 @@ stdenv.mkDerivation {
     owner = "lenonk";
     repo = "plasma6-applet-eventcalendar";
     rev = "master";
-    hash = "sha256-HrviyYM1IrChyGgpaEZVLgDTOkIB+nzeKyb49vD4WCs=";
+    hash = "sha256-pMG4taUTRY8zgxUdt3lBL0U7p+IdHoTysTp/HgrjzHk=";
   };
 
   nativeBuildInputs = [
