@@ -30,6 +30,8 @@ in
 
   networking.hostName = "aorus";
 
+  services.hardware.openrgb.enable = true;
+
   time.timeZone = "America/New_York";
   i18n.defaultLocale = "en_US.UTF-8";
   i18n.extraLocaleSettings = {
@@ -48,12 +50,11 @@ in
 
   system.stateVersion = "26.05";
 
-  modules = {
-    optional = {
-      audio-prod.enable = true;
-      gaming.enable = true;
-      ollama.enable = true;
-    };
+  modules.optional = {
+    audio-prod.enable = true;
+    gaming.enable = true;
+    ollama.enable = true;
+    storage.enable = true;
   };
 
   home-manager = {
