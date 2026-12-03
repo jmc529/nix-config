@@ -50,6 +50,7 @@
     # Show file structure
     tree
     wget2
+    qbittorrent
 
     gcc
     lua

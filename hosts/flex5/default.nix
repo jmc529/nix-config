@@ -31,6 +31,12 @@
   # touch/rotation
   services.libinput.enable = true;
 
+  modules = {
+    optional = {
+      gaming.enable = true;
+    };
+  };
+
   home-manager = {
     users.joe = {
       imports = [

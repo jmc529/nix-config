@@ -35,6 +35,8 @@ nix run nixpkgs#deadnix -- .
 # To lint
 nix flake check
 
+# To update
+nix flake update #then rebuild
 
 # To delete old gens
 sudo nix-env --list-generations --profile /nix/var/nix/profiles/system
