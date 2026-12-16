@@ -1,14 +1,20 @@
-{ lib, stdenv, fetchFromGitHub, cmake, kdePackages }:
+{
+  lib,
+  stdenv,
+  fetchFromGitHub,
+  cmake,
+  kdePackages,
+}:
 
 stdenv.mkDerivation {
   pname = "plasma6-applet-eventcalendar";
-  version = "unstable";
+  version = "1.0.7";
 
   src = fetchFromGitHub {
     owner = "lenonk";
     repo = "plasma6-applet-eventcalendar";
-    rev = "master";
-    hash = "sha256-pMG4taUTRY8zgxUdt3lBL0U7p+IdHoTysTp/HgrjzHk=";
+    rev = "6b17359a9a141aa520cceb8f7f902f4a5aa8d6ad";
+    hash = "sha256-y/1g+mb+JguURg3YbcK5MAtfjC9AKdremZ+9PnpOhM8=";
   };
 
   nativeBuildInputs = [
@@ -19,7 +25,7 @@ stdenv.mkDerivation {
 
   buildInputs = [
     kdePackages.qtbase
-    kdePackages.qtnetworkauth   # for the browser-based Google login helper
+    kdePackages.qtnetworkauth # for the browser-based Google login helper
     kdePackages.libplasma
   ];
 
