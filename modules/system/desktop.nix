@@ -19,5 +19,9 @@
     khelpcenter
     qrca
     kde-gtk-config
+    ktnef
+    kmail
+    kontact
+    akonadi
   ];
 }
