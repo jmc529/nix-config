@@ -4,8 +4,7 @@
 
   programs.nixcord = {
     enable = true;
-    discord.phoenix.enable = true;
-
+    equibop.enable = true;
     discord.equicord.enable = false;
 
     discord.electron = {
